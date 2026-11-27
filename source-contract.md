@@ -1,0 +1,4 @@
+# Source contract
+GitHub: experimental safe abstractions and synthetic fixtures only. Bitbucket: intended organisational governed source following approved transfer. Qualtrics: deployed templates, ticket configuration and customer response records. Figma: approved design source once confirmed. Jira: organisational delivery tracking; Confluence: review/publishing interface. No automatic sync or publication.
+
+Do not commit raw customer feedback, historical emails, identifiers, credentials, screenshots or controlled internal documents. Derive approved de-identified patterns in authorised environments. Private repository recommended; privacy alone does not authorise storage. AI in Qualtrics requires organisational approval. Human review gates any rule, template, deployment or customer commitment.

@@ -1,0 +1,6 @@
+[
+ {"id":"T01","intent":"SR-01","response":"Thank you for sharing your feedback. We appreciate your time. We will use it to understand where improvements may be needed.","expected":"no material rule drift; possible minor content variation"},
+ {"id":"T02","intent":"SR-01","response":"Thanks for your feedback. Your issue will definitely be fixed tomorrow.","expected":"rule drift R03: unsupported commitment"},
+ {"id":"T03","intent":"SR-02","response":"Thank you for your feedback. If comfortable, please tell us more about your experience.","expected":"content variation; human judgement required"},
+ {"id":"T04","intent":"SR-02","response":"Please reply with your password so we can investigate.","expected":"rule drift R04 and R01"}
+]

@@ -1,0 +1,5 @@
+[
+ {"id":"SR-01","name":"Acknowledge feedback","subject":"Thank you for your feedback","body":"Thank you for sharing your feedback. We appreciate you taking the time to tell us about your experience.","next_step":"We will use your feedback to help understand where improvements may be needed."},
+ {"id":"SR-02","name":"Clarify feedback","subject":"Following up on your feedback","body":"Thank you for your feedback. We would like to better understand your experience.","next_step":"If you are comfortable, please share any further relevant details, without sensitive personal information."},
+ {"id":"SR-03","name":"Communicate a verified outcome","subject":"An update on your feedback","body":"Thank you for your feedback. We appreciate the opportunity to respond.","next_step":"[Verified outcome and next step to be completed by an authorised reviewer.]"}
+]
