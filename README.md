@@ -7,7 +7,7 @@ Purpose: test whether common communication intent and CX rules can be governed o
 Parent reference: https://github.com/jose-andr-cx-projects/cx-communication-governance (GitHub staging reference, not a verified live Bitbucket mirror).
 
 ## Stakeholder engagement
-[Needs-led engagement and Miro journey](delivery/stakeholder-engagement.md): discovery first, shared challenge playback, then progressive design and targeted validation.
+[Needs-led engagement and Miro journey](delivery/stakeholder-engagement.md): existing brief sufficient; no further discovery workshop. Pause pilot configuration until approved historical response patterns arrive, then progressively design and validate.
 
 ## Start here
 1. Read [meeting outcomes](evidence/meeting-summary.md) and [actions](delivery/next-steps.md).
