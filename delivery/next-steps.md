@@ -3,7 +3,7 @@
 |---|---|---|---|---|
 | CDI-01 | Review recurring feedback with experienced responders | CDI | Week of 30 Nov | Open |
 | CDI-02 | Provide approved, de-identified historical patterns and draft scripts | CDI | Week of 30 Nov | Open |
-| CDI-03 | Prepare separate repository and controlled access | CX | Initial | GitHub scaffold imported; Bitbucket access pending |
+| CDI-03 | Prepare separate repository and controlled access | CX | Initial | Pilot scaffold prepared; Bitbucket access pending |
 | CDI-04 | Use existing brief to populate Miro needs and proposed shared challenge; validate progressively as needed | CX / CDI | As needed | Brief sufficient; no further unpacking session |
 | CDI-05 | Design questionnaire and ticketing flow | CDI | Week of 30 Nov | Open |
 | CDI-06 | Design ticket messaging | CDI | Week of 7 Dec | Open |
