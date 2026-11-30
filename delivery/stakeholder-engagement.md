@@ -29,11 +29,11 @@ Use the four existing domains as the facilitator's synthesis framework, not a st
 
 Populate only dimensions needed for this pilot. Retain a reference to validated inputs for each definition; distinguish draft, validated and approved states. Validate meaning with CDI through concrete questions or examples rather than architectural terminology.
 
-Architecture reference: https://github.com/jose-andr-cx-projects/business-context-architecture-develop-deliver
+Architecture reference: Business Context Architecture (Develop + Deliver); organisational repository link to be confirmed.
 
 ## Miro and repository boundaries
 
-Use a dedicated section of the existing Business Context Architecture Miro board, following the existing six frames. Populate the needs and proposed shared challenge frames from the existing brief. Seek lightweight correction asynchronously as needed; add later frames as outputs emerge. Miro is the collaborative visual journey and input record; the designated approved organisational repository is intended to govern reusable definitions. GitHub is experimental staging only. No automatic Miro synchronisation, Bitbucket transfer or operational approval is implied. Do not copy raw customer or controlled organisational content to GitHub.
+Use a dedicated section of the existing Business Context Architecture Miro board, following the existing six frames. Populate the needs and proposed shared challenge frames from the existing brief. Seek lightweight correction asynchronously as needed; add later frames as outputs emerge. Miro is the collaborative visual journey and input record; the designated approved organisational repository is intended to govern reusable definitions. Bitbucket is the intended organisational source for governed definitions, subject to approved setup. No automatic Miro synchronisation or operational approval is implied. Do not copy raw customer or controlled organisational content into the pilot repository.
 
 ## Next increment
 
@@ -45,4 +45,4 @@ Source: Maddy's initial email supplied by the facilitator, and [Friday meeting s
 
 Proposed How Might We: How might we make it easier for teams to respond consistently to customer feedback, while keeping communications flexible and easy to maintain as the closed-loop process scales?
 
-Status: brief sufficient; awaiting approved historical examples. Scripts, design specifications, rule validation, Qualtrics testing and Bitbucket access remain dependencies for subsequent stages. No actual customer records should be uploaded to GitHub.
+Status: brief sufficient; awaiting approved historical examples. Scripts, design specifications, rule validation, Qualtrics testing and Bitbucket access remain dependencies for subsequent stages. No actual customer records should be uploaded to the pilot repository.
