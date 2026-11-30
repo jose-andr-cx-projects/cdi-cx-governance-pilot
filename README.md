@@ -4,7 +4,7 @@ Status: experimental, synthetic only. Not approved for operational deployment.
 
 Purpose: test whether common communication intent and CX rules can be governed once and reused in Qualtrics closed-loop feedback. Start with Contact Centre, not the entire organisation.
 
-Parent reference: https://github.com/jose-andr-cx-projects/cx-communication-governance (GitHub staging reference, not a verified live Bitbucket mirror).
+Parent reference: [https://github.com/jose-andr-cx-projects/cx-communication-governance](https://bitbucket.org/jose-andr/cx-communication-governance) 
 
 ## Stakeholder engagement
 [Needs-led engagement and Miro journey](delivery/stakeholder-engagement.md): existing brief sufficient; no further discovery workshop. Pause pilot configuration until approved historical response patterns arrive, then progressively design and validate.
